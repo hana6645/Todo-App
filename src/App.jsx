@@ -3,6 +3,7 @@ import './App.css'
 import Evenodd from './evenodd'
 import Quotes from './Quotes'
 import Switch from './Switch'
+import Todo from './Todo'
 function App() {
   
 
@@ -12,6 +13,7 @@ function App() {
     <Switch/>
     <Quotes/>
     <Evenodd/>
+    <Todo/>
     </>
 
     
